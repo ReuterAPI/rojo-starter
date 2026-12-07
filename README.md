@@ -1,5 +1,7 @@
 # rojo-starter
 
+[![ci](https://github.com/ReuterAPI/rojo-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/ReuterAPI/rojo-starter/actions/workflows/ci.yml)
+
 A Rojo project you can clone and ship from in five minutes. No framework, no magic.
 
 ## What's in it
