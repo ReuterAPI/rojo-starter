@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>rojo-starter</title>
+<style>
+  body { margin: 0; background: #101010; color: #e6e3dc; font: 16px/1.6 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  p { margin: 0 0 16px; color: #b4b0a6; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: #7d7a72; margin: 34px 0 10px; font-weight: 600; }
+  ul { margin: 0; padding-left: 18px; color: #b4b0a6; }
+  li { margin: 4px 0; }
+  pre { background: #171715; border: 1px solid #262522; padding: 12px 14px; overflow-x: auto; font-size: 13px; color: #d8d4cb; }
+  a { color: #d9a15b; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .back { font-size: 13px; color: #7d7a72; margin-bottom: 28px; display: block; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="https://reuterapi.github.io/">ReuterAPI</a>
+  <h1>rojo-starter</h1>
+  <p>Plain Rojo project template.</p>
+  <h2>What it does</h2>
+  <ul>
+    <li>server, client and shared folders already split the usual way</li>
+    <li>foreman pins Rojo; selene + stylua + rojo build in CI</li>
+    <li>no framework, no magic, a baseplate and a spawn</li>
+  </ul>
+  <h2>Run</h2>
+  <pre>foreman install
+rojo serve
+rojo build default.project.json --output place.rbxlx</pre>
+  <p><a href="https://github.com/ReuterAPI/rojo-starter">github.com/ReuterAPI/rojo-starter</a></p>
+</main>
+</body>
+</html>
